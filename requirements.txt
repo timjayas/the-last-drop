@@ -1,0 +1,2 @@
+# Numerical models. results.py needs only the Python standard library.
+numpy>=1.26,<3

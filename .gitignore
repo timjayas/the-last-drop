@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.ruff_cache/
+.vscode/
+.idea/
+
+# Generated traces and per-worker intermediates
+/data/*.bin
+/data/*.json
+/data/landing_*.csv
+
+# Regenerated film, stills and audio. Published versions live in media/.
+/*.mp4
+/*.wav
+/*.jpg
+/*.png
+/*.zip

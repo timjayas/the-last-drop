@@ -1,0 +1,4 @@
+-r requirements.txt
+Pillow>=10
+moderngl>=5.10,<6
+opencv-python-headless>=4.9
